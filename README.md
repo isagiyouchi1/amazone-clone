@@ -1,1 +1,2 @@
-# amazone-clone
+ amazone-clone
+ yarastildi =)
